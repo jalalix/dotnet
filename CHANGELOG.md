@@ -1,6 +1,8 @@
 # Release Notes
 All notable changes to this package will be documented in this file.
 
+- Corrected the MIT license copyright holder and year
+
 ## 0.2.1
 - Include README in the NuGet package
 
